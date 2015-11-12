@@ -1,1 +1,3 @@
-Welcome to the manta-config-engine-app wiki!
+Welcome to the Manta Config Engine App wiki!
+
+Feel free to improve this Wiki anytime. Help building this documentation.
